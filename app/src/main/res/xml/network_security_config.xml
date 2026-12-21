@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Proxima makes no internet requests. Local discovery uses raw sockets, which this config doesn't cover;
+     any HTTP(S) use would be HTTPS-only. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

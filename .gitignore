@@ -1,0 +1,17 @@
+# build outputs, local machine files, APKs and signing keys never belong in the repo
+.gradle/
+**/build/
+**/.cxx/
+.kotlin/
+local.properties
+.idea/
+*.iml
+captures/
+**/build-output/*.apk
+**/build-output/*.unsigned
+*.jks
+*.keystore
+build/
+*/build/
+.cxx/
+build-output/

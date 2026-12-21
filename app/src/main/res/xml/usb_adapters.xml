@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- RTL8812BU / RTL8822BU adapters Proxima can drive in monitor mode -->
+<resources>
+    <usb-device vendor-id="3034" product-id="47122" />  <!-- 0bda:b812 Realtek RTL88x2BU -->
+    <usb-device vendor-id="3034" product-id="47148" />  <!-- 0bda:b82c -->
+    <usb-device vendor-id="9047" product-id="301" />    <!-- 2357:012d TP-Link Archer T3U -->
+    <usb-device vendor-id="9047" product-id="302" />    <!-- 2357:012e TP-Link Archer T3U Nano -->
+    <usb-device vendor-id="9047" product-id="312" />    <!-- 2357:0138 TP-Link Archer T3U Plus -->
+    <usb-device vendor-id="9047" product-id="277" />    <!-- 2357:0115 TP-Link Archer T4U v3 -->
+    <usb-device vendor-id="2821" product-id="6220" />   <!-- 0b05:184c ASUS USB-AC53 Nano -->
+    <usb-device vendor-id="2821" product-id="6256" />   <!-- 0b05:1870 ASUS USB-AC55 B1 -->
+    <usb-device vendor-id="2821" product-id="6260" />   <!-- 0b05:1874 ASUS USB-AC55 B1 -->
+    <usb-device vendor-id="29586" product-id="47138" /> <!-- 7392:b822 Edimax EW-7822ULC -->
+    <usb-device vendor-id="2118" product-id="36949" />  <!-- 0846:9055 Netgear A6150 -->
+</resources>

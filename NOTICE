@@ -1,0 +1,45 @@
+Proxima
+Copyright (C) 2026 Shanzal Firoz (madebyshanxal)
+
+Proxima is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. See LICENSE.
+
+Proxima includes the following third-party components, each under its own
+licence. Their licences apply to those components only.
+
+Separate program bundled in the APK (GPL-2.0-only)
+  The capture helper (capture-helper/, packaged as
+  lib/arm64-v8a/libproxima_capture.so) is a separate program that the app runs
+  as its own process and talks to over a local socket; it is never linked into
+  the app. It is licensed under the GNU GPL version 2 only, because it contains:
+  - OpenIPC devourer, the Realtek userspace Wi-Fi driver
+    (https://github.com/OpenIPC/devourer, commit in
+    capture-helper/devourer/UPSTREAM_COMMIT), GPL-2.0-only, with some files
+    under BSD-3-Clause / BSD-3-Clause-Clear as marked in those files.
+    Modified for Proxima: trimmed to the RTL8822BU/RTL8812BU backend, libusb
+    taken from the parent build, log lines also written to the helper's log file.
+  - libusb 1.0.30 (https://libusb.info), LGPL-2.1-or-later
+    (licenses/libusb-LGPL-2.1.txt), linked statically into the helper.
+  Full licence: capture-helper/LICENSE. Source: this repository.
+
+Libraries (Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0)
+  - Android Jetpack / AndroidX: Jetpack Compose (UI, Material 3, Material
+    Icons), Activity, Navigation, Lifecycle, Core, Core SplashScreen, DataStore,
+    CameraX — Copyright The Android Open Source Project
+  - Kotlin standard library, kotlinx.coroutines, kotlinx.serialization
+    — Copyright JetBrains s.r.o. and Kotlin contributors
+  - Shizuku API and provider — Copyright RikkaApps
+
+Data
+  - MAC address maker names: the IEEE registry as published in Wireshark's
+    "manuf" file (https://www.wireshark.org/download/automated/data/manuf),
+    Wireshark is GPL-2.0-or-later.
+  - Bluetooth company identifiers: Bluetooth SIG Assigned Numbers
+    (https://bitbucket.org/bluetooth-SIG/public).
+
+Fonts (SIL Open Font License 1.1, https://openfontlicense.org)
+  - Cal Sans — Copyright The Cal Sans Project Authors
+  - Outfit — Copyright The Outfit Project Authors
+  - OpenMono — Copyright the OpenMono authors (licenses/OpenMono-OFL.txt)

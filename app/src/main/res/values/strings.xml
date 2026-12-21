@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Proxima</string>
+    <string name="scan_channel">Scanning</string>
+    <string name="scan_channel_desc">Shown while Proxima is scanning, with a button to stop.</string>
+</resources>
